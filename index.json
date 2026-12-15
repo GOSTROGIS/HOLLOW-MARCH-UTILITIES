@@ -1,0 +1,446 @@
+{
+ "regions": [
+  {
+   "slug": "anchor-field",
+   "file": "data/anchor-field.json",
+   "types": [
+    "other",
+    "power",
+    "sewer",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "blind-serai",
+   "file": "data/blind-serai.json",
+   "types": [
+    "other",
+    "power",
+    "sewer",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "cairnmarket",
+   "file": "data/cairnmarket.json",
+   "types": [
+    "power",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "cinderward",
+   "file": "data/cinderward.json",
+   "types": [
+    "gas",
+    "other",
+    "power",
+    "sewer",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "court-common",
+   "file": "data/court-common.json",
+   "types": [
+    "gas",
+    "other",
+    "power",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "dunmire-ferry",
+   "file": "data/dunmire-ferry.json",
+   "types": [
+    "power",
+    "sewer",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "ebb-strand",
+   "file": "data/ebb-strand.json",
+   "types": [
+    "gas",
+    "other",
+    "power",
+    "sewer",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "far-mile",
+   "file": "data/far-mile.json",
+   "types": [
+    "gas",
+    "other",
+    "power",
+    "sewer",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "gloamharbor",
+   "file": "data/gloamharbor.json",
+   "types": [
+    "gas",
+    "other",
+    "power",
+    "sewer",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "hollow-abbey",
+   "file": "data/hollow-abbey.json",
+   "types": [
+    "gas",
+    "other",
+    "power",
+    "sewer",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "howe-sound",
+   "file": "data/howe-sound.json",
+   "types": [
+    "gas",
+    "other",
+    "power",
+    "sewer",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "innermost-village",
+   "file": "data/innermost-village.json",
+   "types": [
+    "power",
+    "sewer",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "last-bed",
+   "file": "data/last-bed.json",
+   "types": [
+    "gas",
+    "other",
+    "power",
+    "sewer",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "mirror-salt",
+   "file": "data/mirror-salt.json",
+   "types": [
+    "power",
+    "telecom"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "ninth-mile",
+   "file": "data/ninth-mile.json",
+   "types": [
+    "gas",
+    "other",
+    "power",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "pale-measure",
+   "file": "data/pale-measure.json",
+   "types": [
+    "gas",
+    "other",
+    "power",
+    "sewer",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "rime-lantern",
+   "file": "data/rime-lantern.json",
+   "types": [
+    "power",
+    "sewer",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "rushlight-fen",
+   "file": "data/rushlight-fen.json",
+   "types": [
+    "gas",
+    "other",
+    "power",
+    "sewer",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "salt-watch",
+   "file": "data/salt-watch.json",
+   "types": [
+    "power",
+    "sewer",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "sluice-chapel",
+   "file": "data/sluice-chapel.json",
+   "types": [
+    "other",
+    "power",
+    "sewer",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "smothered-kiln",
+   "file": "data/smothered-kiln.json",
+   "types": [
+    "power",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "unclaimed-fields",
+   "file": "data/unclaimed-fields.json",
+   "types": [
+    "other",
+    "power",
+    "sewer",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "washhouse-row",
+   "file": "data/washhouse-row.json",
+   "types": [
+    "gas",
+    "other",
+    "power",
+    "sewer",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    },
+    {
+     "service": "https://services9.arcgis.com/nz97KciUs5nOw64q/arcgis/rest/services",
+     "licence": "Open Government Licence - City of Port Coquitlam",
+     "layers": [
+      "Fibre_Optic_Network/FibreOpticDucts (42)",
+      "Fibre_Optic_Network/FibreOpticChambers (31)",
+      "Streetlight_Network/StreetlightDucts (702)",
+      "Streetlight_Network/Streetlights (1003)",
+      "Streetlight_Network/StreetlightComponents (313)",
+      "Water_Network/WtrSystemValves (651)",
+      "Water_Network/Hydrants (231)",
+      "Water_Network/WtrAirValves (45)",
+      "Water_Network/WtrControlValves (46)"
+     ]
+    },
+    {
+     "service": "https://services3.arcgis.com/A7O8YnTNtzRPIn7T/arcgis/rest/services",
+     "licence": "Open Government Licence - City of New Westminster",
+     "layers": [
+      "Cityworks_WaterMapAGOL/MetroVan Water Mains (1000)",
+      "Water/Water (55)"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "white-meridian",
+   "file": "data/white-meridian.json",
+   "types": [
+    "power",
+    "sewer",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "slug": "white-wells",
+   "file": "data/white-wells.json",
+   "types": [
+    "power",
+    "telecom",
+    "water"
+   ],
+   "sources": [
+    {
+     "source": "OpenStreetMap via Overpass",
+     "licence": "ODbL 1.0, (c) OpenStreetMap contributors"
+    }
+   ]
+  }
+ ]
+}
